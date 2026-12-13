@@ -1,0 +1,144 @@
+/* Mengatur seluruh halaman */
+* {
+    box-sizing: border-box;
+}
+
+/* Mengatur tampilan dasar halaman */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+/* Background halaman login */
+.login-page {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 25px;
+    background-color: #F7F3E9;
+}
+
+/* Kotak utama login */
+.login-card {
+    width: 100%;
+    max-width: 430px;
+    padding: 35px;
+    background-color: #FFFFFF;
+    border-radius: 15px;
+    box-shadow: 0 8px 30px rgba(91, 30, 43, 0.15);
+}
+
+/* Mengatur posisi logo */
+.login-logo {
+    text-align: center;
+    margin-bottom: 15px;
+}
+
+/* Mengatur ukuran logo desktop */
+.login-logo img {
+    width: 100%;
+    max-width: 180px;
+    height: auto;
+    object-fit: contain;
+}
+
+/* Bagian judul login */
+.login-header {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+/* Judul Masuk */
+.login-header h2 {
+    color: #5B1E2B;
+    font-size: 28px;
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+/* Keterangan login */
+.login-header p {
+    color: #77716B;
+    margin: 0;
+}
+
+/* Label username dan password */
+.login-card .form-label {
+    color: #302326;
+    font-weight: 600;
+}
+
+/* Input username dan password */
+.login-card .form-control {
+    padding: 12px;
+    border: 1px solid #D8D0C5;
+    border-radius: 8px;
+}
+
+/* Efek ketika input dipilih */
+.login-card .form-control:focus {
+    border-color: #B99A45;
+    box-shadow: 0 0 0 3px rgba(185, 154, 69, 0.15);
+}
+
+/* Tombol masuk */
+.btn-login {
+    width: 100%;
+    padding: 13px;
+    border: none;
+    border-radius: 8px;
+    background-color: #5B1E2B;
+    color: white;
+    font-weight: bold;
+    transition: 0.3s;
+    cursor: pointer;
+}
+
+/* Efek ketika tombol diarahkan */
+.btn-login:hover {
+    background-color: #762B3C;
+}
+
+/* Footer halaman login */
+.login-footer {
+    text-align: center;
+    margin-top: 25px;
+    padding-top: 18px;
+    border-top: 1px solid #EAE3D8;
+}
+
+/* Tulisan copyright */
+.login-footer p {
+    color: #77716B;
+    font-size: 14px;
+    margin-bottom: 8px;
+}
+
+/* Link kembali ke beranda */
+.login-footer a {
+    color: #8B7133;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+/* Efek link ketika diarahkan */
+.login-footer a:hover {
+    color: #5B1E2B;
+    text-decoration: underline;
+}
+
+/* Tampilan perangkat HP */
+@media (max-width: 480px) {
+
+    /* Menyesuaikan ukuran kotak login */
+    .login-card {
+        padding: 25px;
+    }
+
+    /* Menyesuaikan ukuran logo HP */
+    .login-logo img {
+        max-width: 160px;
+    }
+
+}

@@ -1,0 +1,1069 @@
+/* =====================================
+   PENGATURAN DASAR WEBSITE
+===================================== */
+
+/* Mengatur tampilan dasar seluruh halaman */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f8f9fa;
+    color: #333;
+    margin: 0;
+    padding: 0;
+}
+
+/* Mengatur tampilan judul */
+h1, h2, h3, h4, h5 {
+    font-weight: 700;
+}
+
+/* =====================================
+   NAVBAR
+===================================== */
+
+/* Mengatur navbar website */
+.navbar {
+    background-color: #212529 !important;
+    padding: 15px 0;
+}
+
+/* Mengatur nama website */
+.navbar-brand {
+    font-size: 22px;
+    font-weight: bold;
+}
+
+/* Mengatur menu navigasi */
+.navbar .nav-link {
+    color: white !important;
+    margin-left: 15px;
+    transition: 0.3s;
+}
+
+/* Efek ketika menu diarahkan kursor */
+.navbar .nav-link:hover {
+    color: #ffc107 !important;
+}
+
+/* =====================================
+   HERO SECTION
+===================================== */
+
+/* Mengatur banner halaman utama */
+/* =====================================
+   BANNER UTAMA WEBSITE
+===================================== */
+
+/* Mengatur tampilan banner utama */
+.hero-section {
+    background-color: #5B1E2B;
+    color: #FFFFFF;
+    padding: 80px 20px;
+    text-align: center;
+}
+
+/* Judul banner */
+.hero-section h1 {
+    color: #FFFFFF;
+    font-size: 38px;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+/* Deskripsi banner */
+.hero-section p {
+    color: #F7F3E9;
+    font-size: 17px;
+    margin-bottom: 0;
+}
+
+/* Tampilan banner di HP */
+@media (max-width: 576px) {
+    .hero-section {
+        padding: 55px 20px;
+    }
+
+    .hero-section h1 {
+        font-size: 27px;
+    }
+
+    .hero-section p {
+        font-size: 15px;
+    }
+}
+
+/* =====================================
+   KARTU TEMPAT KULINER
+===================================== */
+
+/* Mengatur judul daftar kuliner */
+.section-title {
+    font-size: 28px;
+    border-left: 5px solid #ffc107;
+    padding-left: 12px;
+}
+
+/* Mengatur kartu kuliner */
+.card {
+    border: none;
+    border-radius: 12px;
+    overflow: hidden;
+    transition: 0.3s;
+}
+
+/* Efek kartu ketika diarahkan kursor */
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
+}
+
+/* Mengatur gambar kartu */
+.card-img-top {
+    object-fit: cover;
+}
+
+/* Mengatur isi kartu */
+.card-body {
+    padding: 20px;
+}
+
+
+/* =====================================
+   DASHBOARD ADMIN
+===================================== */
+
+/* Mengatur tampilan dashboard */
+.container.my-5 {
+    min-height: 400px;
+}
+
+/* Mengatur tombol */
+.btn-dark {
+    background-color: #212529;
+}
+
+/* =====================================
+   FOOTER
+===================================== */
+
+/* Mengatur footer website */
+footer {
+    background-color: #212529;
+    padding: 20px;
+}
+
+/* =====================================
+   RESPONSIVE MOBILE
+===================================== */
+
+/* Penyesuaian tampilan untuk layar HP */
+@media (max-width: 768px) {
+
+    .hero-section {
+        padding: 60px 15px !important;
+    }
+
+    .hero-section h1 {
+        font-size: 30px;
+    }
+
+    .hero-section p {
+        font-size: 16px;
+    }
+
+    .section-title {
+        font-size: 23px;
+    }
+
+    .login-container {
+        margin-top: 40px;
+    }
+}
+
+/* =====================================
+   LAYOUT ADMIN
+===================================== */
+
+/* Mengatur keseluruhan halaman admin */
+.admin-wrapper {
+    display: flex;
+    min-height: 100vh;
+    background-color: #f8f9fa;
+}
+
+/* =====================================
+   SIDEBAR ADMIN
+===================================== */
+
+/* Mengatur sidebar di sebelah kiri */
+.admin-sidebar {
+    width: 260px;
+    min-width: 260px;
+    background-color: #212529;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    position: sticky;
+    top: 0;
+    height: 100vh;
+}
+
+/* Mengatur bagian logo sidebar */
+.sidebar-brand {
+    padding: 25px 20px;
+    border-bottom: 1px solid #495057;
+}
+
+.sidebar-brand h4 {
+    font-size: 19px;
+    margin-bottom: 5px;
+}
+
+.sidebar-brand small {
+    color: #adb5bd;
+}
+
+/* Mengatur daftar menu sidebar */
+.sidebar-menu {
+    list-style: none;
+    padding: 20px 12px;
+    margin: 0;
+}
+
+/* Mengatur setiap menu */
+.sidebar-menu li {
+    margin-bottom: 8px;
+}
+
+/* Mengatur link menu */
+.sidebar-menu a {
+    display: block;
+    color: #dee2e6;
+    text-decoration: none;
+    padding: 12px 15px;
+    border-radius: 7px;
+    transition: 0.3s;
+}
+
+/* Efek hover menu */
+.sidebar-menu a:hover {
+    background-color: #495057;
+    color: #ffc107;
+}
+
+/* =====================================
+   TOMBOL LOGOUT
+===================================== */
+
+/* Meletakkan logout di bagian bawah sidebar */
+.sidebar-logout {
+    margin-top: auto;
+    padding: 20px;
+}
+
+/* Mengatur tombol logout */
+.sidebar-logout button {
+    width: 100%;
+    padding: 11px;
+    border: none;
+    border-radius: 7px;
+    background-color: #dc3545;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+/* Efek hover tombol logout */
+.sidebar-logout button:hover {
+    background-color: #bb2d3b;
+}
+
+/* =====================================
+   KONTEN ADMIN
+===================================== */
+
+/* Mengatur bagian kanan halaman admin */
+.admin-main {
+    flex: 1;
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+/* Mengatur header admin */
+.admin-header {
+    background-color: white;
+    padding: 20px 30px;
+    border-bottom: 1px solid #dee2e6;
+}
+
+/* Mengatur judul header */
+.admin-header h5 {
+    margin: 0;
+}
+
+/* Mengatur area konten */
+.admin-content {
+    flex: 1;
+    padding: 30px;
+}
+
+/* =====================================
+   FOOTER ADMIN
+===================================== */
+
+/* Footer berada di bawah konten sebelah kanan */
+.admin-footer {
+    background-color: white;
+    border-top: 1px solid #dee2e6;
+    padding: 18px 30px;
+    text-align: center;
+}
+
+/* Mengatur teks footer */
+.admin-footer p {
+    margin: 0;
+    color: #6c757d;
+    font-size: 14px;
+}
+
+/* =====================================
+   RESPONSIVE ADMIN
+===================================== */
+
+/* Mengatur tampilan admin pada layar HP */
+@media (max-width: 768px) {
+
+    /* Menjaga konten tetap memenuhi layar */
+    .admin-wrapper {
+        flex-direction: row;
+    }
+
+    /* Mengubah sidebar menjadi menu geser */
+    .admin-sidebar {
+        position: fixed;
+        top: 0;
+        left: 0;
+        z-index: 1050;
+
+        width: 280px;
+        min-width: 280px;
+        max-width: 85vw;
+
+        height: 100vh;
+        min-height: 100vh;
+
+        overflow-y: auto;
+
+        transform: translateX(-100%);
+        transition: transform 0.3s ease;
+    }
+
+    /* Menampilkan sidebar ketika tombol diklik */
+    .admin-sidebar.active {
+        transform: translateX(0);
+    }
+
+    /* Mengatur lapisan gelap */
+    .sidebar-overlay {
+        display: block;
+        position: fixed;
+        inset: 0;
+
+        background-color: rgba(0, 0, 0, 0.45);
+
+        z-index: 1040;
+
+        opacity: 0;
+        visibility: hidden;
+
+        transition: 0.3s;
+    }
+
+    /* Menampilkan lapisan gelap */
+    .sidebar-overlay.active {
+        opacity: 1;
+        visibility: visible;
+    }
+
+    /* Mencegah halaman bergulir saat sidebar terbuka */
+    body.sidebar-open {
+        overflow: hidden;
+    }
+
+    /* Mengatur bagian utama admin */
+    .admin-main {
+        width: 100%;
+        min-width: 0;
+    }
+
+    /* Mengatur header admin */
+    .admin-header {
+        padding: 15px 20px;
+    }
+
+    /* Mengatur baris tombol dan nama pengguna */
+    .admin-header-top {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        margin-bottom: 15px;
+    }
+
+    /* Menampilkan tombol garis tiga */
+    .admin-sidebar-toggle {
+        display: block;
+        border: none;
+        background: none;
+        color: #212529;
+        font-size: 27px;
+        line-height: 1;
+        padding: 3px 8px;
+        cursor: pointer;
+    }
+
+    /* Mengatur nama pengguna */
+    .admin-user-name {
+        font-size: 15px;
+        font-weight: bold;
+        color: #212529;
+    }
+
+    /* Mengatur konten admin */
+    .admin-content {
+        padding: 20px 15px;
+    }
+
+    /* Mengatur footer admin */
+    .admin-footer {
+        padding: 18px 15px;
+    }
+}
+
+/* =====================================
+   HEADER DAN NAMA ADMIN
+===================================== */
+
+/* Mengatur baris header */
+.admin-header-top {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    margin-bottom: 10px;
+}
+
+/* Menyembunyikan tombol garis tiga di laptop */
+.admin-sidebar-toggle {
+    display: none;
+}
+
+/* Mengatur nama pengguna */
+.admin-user-name {
+    color: #212529;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+/* =====================================
+   JUDUL BAGIAN DAFTAR KULINER
+===================================== */
+
+/* Mengatur judul bagian */
+.section-title {
+    color: #5B1E2B;
+    font-size: 28px;
+    font-weight: bold;
+    padding-bottom: 12px;
+    border-bottom: 3px solid #B99A45;
+    display: inline-block;
+}
+
+/* Menyesuaikan judul pada layar HP */
+@media (max-width: 576px) {
+    .section-title {
+        font-size: 23px;
+    }
+}
+
+/* =====================================
+   KARTU TEMPAT KULINER
+===================================== */
+
+/* Mengatur tampilan kartu */
+.card {
+    border: 1px solid #EAE3D8;
+    border-radius: 12px;
+    overflow: hidden;
+    transition: 0.3s;
+}
+
+/* Efek ketika kartu diarahkan */
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(91, 30, 43, 0.15) !important;
+}
+
+/* Mengatur gambar kartu */
+.card-img-top {
+    object-fit: cover;
+}
+
+/* Judul tempat kuliner */
+.card-title {
+    color: #5B1E2B;
+    font-weight: bold;
+}
+
+/* Jenis makanan */
+.card-body .text-muted {
+    color: #8B7133 !important;
+}
+
+/* Tombol lihat detail */
+.card .btn-dark {
+    background-color: #5B1E2B;
+    border-color: #5B1E2B;
+}
+
+/* Efek tombol */
+.card .btn-dark:hover {
+    background-color: #762B3C;
+    border-color: #762B3C;
+}
+
+/* =====================================
+   TOMBOL DAN INPUT PENCARIAN
+===================================== */
+
+/* Tombol cari */
+form .btn-dark {
+    background-color: #5B1E2B;
+    border-color: #5B1E2B;
+}
+
+/* Efek tombol cari */
+form .btn-dark:hover {
+    background-color: #762B3C;
+    border-color: #762B3C;
+}
+
+/* Input pencarian */
+form .form-control {
+    border: 1px solid #D8D0C5;
+    border-radius: 8px;
+}
+
+/* Efek ketika input dipilih */
+form .form-control:focus {
+    border-color: #B99A45;
+    box-shadow: 0 0 0 3px rgba(185, 154, 69, 0.15);
+}
+
+/* =====================================
+   FOOTER WEBSITE
+===================================== */
+
+/* Mengatur tampilan footer */
+footer {
+    background-color: #5B1E2B !important;
+    color: #F7F3E9 !important;
+    border-top: 3px solid #B99A45;
+}
+
+/* Mengatur tulisan footer */
+footer p {
+    color: #F7F3E9;
+    font-size: 14px;
+}
+
+/* =====================================
+   HALAMAN DETAIL TEMPAT KULINER
+===================================== */
+
+/* Mengatur gambar tempat kuliner */
+.detail-image {
+    width: 100%;
+    max-height: 420px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+/* Mengatur judul tempat kuliner */
+.detail-title {
+    color: #5B1E2B;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+/* Mengatur informasi detail */
+.detail-info {
+    background-color: #F7F3E9;
+    padding: 20px;
+    border-radius: 10px;
+    border-left: 4px solid #B99A45;
+}
+
+/* Mengatur label informasi */
+.detail-info strong {
+    color: #5B1E2B;
+}
+
+/* Tombol kembali */
+.btn-kembali {
+    background-color: #5B1E2B;
+    color: #FFFFFF;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 7px;
+    text-decoration: none;
+}
+
+/* Efek tombol kembali */
+.btn-kembali:hover {
+    background-color: #762B3C;
+    color: #FFFFFF;
+}
+
+/* =====================================
+   DASHBOARD ADMINISTRATOR
+===================================== */
+
+/* Bagian sambutan dashboard */
+.dashboard-welcome h2 {
+    color: #5B1E2B;
+    font-weight: bold;
+}
+
+/* Deskripsi sambutan */
+.dashboard-welcome p {
+    color: #77716B;
+}
+
+/* Kartu informasi dashboard */
+.dashboard-card {
+    border: 1px solid #EAE3D8;
+    border-top: 4px solid #B99A45;
+    border-radius: 12px;
+}
+
+/* Label informasi */
+.dashboard-label {
+    color: #77716B;
+    font-weight: 600;
+}
+
+/* Angka jumlah data */
+.dashboard-number {
+    color: #5B1E2B;
+    font-size: 38px;
+    font-weight: bold;
+    margin: 15px 0 20px;
+}
+
+/* Tombol dashboard */
+.dashboard-button {
+    background-color: #5B1E2B;
+    color: #FFFFFF;
+    border-radius: 7px;
+    padding: 9px 18px;
+}
+
+/* Efek tombol */
+.dashboard-button:hover {
+    background-color: #762B3C;
+    color: #FFFFFF;
+}
+
+/* =====================================
+   HALAMAN KELOLA TEMPAT KULINER
+===================================== */
+
+/* Judul halaman admin */
+.admin-page-heading h2 {
+    color: #5B1E2B;
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+/* Deskripsi halaman */
+.admin-page-heading p {
+    margin-bottom: 0;
+}
+
+/* Tombol utama admin */
+.btn-admin-primary {
+    background-color: #5B1E2B;
+    color: #FFFFFF;
+    border: 1px solid #5B1E2B;
+}
+
+/* Efek tombol utama */
+.btn-admin-primary:hover {
+    background-color: #762B3C;
+    color: #FFFFFF;
+}
+
+/* Tombol cetak PDF */
+.btn-pdf {
+    background-color: #B99A45;
+    color: #FFFFFF;
+    border: 1px solid #B99A45;
+}
+
+/* Efek tombol PDF */
+.btn-pdf:hover {
+    background-color: #987C32;
+    color: #FFFFFF;
+}
+
+/* Kartu tabel */
+.admin-table-card {
+    border: 1px solid #EAE3D8;
+    border-radius: 10px;
+}
+
+/* Kepala tabel */
+.admin-table-card thead th {
+    background-color: #5B1E2B;
+    color: #FFFFFF;
+    white-space: nowrap;
+    padding: 13px;
+}
+
+/* Isi tabel */
+.admin-table-card tbody td {
+    color: #302326;
+    padding: 12px;
+}
+
+/* Gambar tabel */
+.admin-table-image {
+    width: 80px;
+    height: 60px;
+    object-fit: cover;
+    border-radius: 6px;
+}
+
+/* Baris tabel ketika diarahkan */
+.admin-table-card tbody tr:hover {
+    background-color: #F7F3E9;
+}
+
+/* Pagination aktif */
+.pagination .page-item.active .page-link {
+    background-color: #5B1E2B;
+    border-color: #5B1E2B;
+}
+
+/* Warna link pagination */
+.pagination .page-link {
+    color: #5B1E2B;
+}
+
+/* Tampilan layar HP */
+@media (max-width: 576px) {
+
+    .admin-page-heading h2 {
+        font-size: 23px;
+    }
+
+    .admin-table-card .card-body {
+        padding: 12px;
+    }
+
+}
+
+/* =====================================
+   FORM TAMBAH DAN EDIT DATA
+===================================== */
+
+/* Kartu formulir */
+.admin-form-card {
+    border: 1px solid #EAE3D8;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+/* Header formulir */
+.admin-form-card .card-header {
+    background-color: #5B1E2B;
+    color: #FFFFFF;
+    padding: 18px 22px;
+    border-bottom: 3px solid #B99A45;
+}
+
+/* Judul header formulir */
+.admin-form-card .card-header h5 {
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+/* Deskripsi header formulir */
+.admin-form-card .card-header small {
+    color: #F7F3E9;
+}
+
+/* Label formulir */
+.admin-form-card .form-label {
+    color: #302326;
+    font-weight: 600;
+}
+
+/* Input formulir */
+.admin-form-card .form-control {
+    border: 1px solid #D8D0C5;
+    border-radius: 8px;
+    padding: 11px;
+}
+
+/* Efek input ketika dipilih */
+.admin-form-card .form-control:focus {
+    border-color: #B99A45;
+    box-shadow: 0 0 0 3px rgba(185, 154, 69, 0.15);
+}
+
+/* Tampilan formulir pada HP */
+@media (max-width: 576px) {
+    .admin-form-card .card-body {
+        padding: 20px !important;
+    }
+}
+
+/* =====================================
+   HALAMAN EDIT TEMPAT KULINER
+===================================== */
+
+/* Gambar yang sedang digunakan */
+.edit-preview-image {
+    width: 180px;
+    height: 130px;
+    object-fit: cover;
+    border-radius: 10px;
+    border: 2px solid #EAE3D8;
+}
+
+/* Tampilan gambar di HP */
+@media (max-width: 576px) {
+    .edit-preview-image {
+        width: 100%;
+        max-width: 220px;
+        height: 150px;
+    }
+}
+/* Mengatur tampilan judul kolom DataTables */
+#tabelKuliner thead th {
+    color: #5B1E2B;
+    background-color: #F7F3E9;
+    white-space: nowrap;
+    vertical-align: middle;
+}
+
+/* =====================================
+   PERBAIKAN NAVBAR WEBSITE
+===================================== */
+
+/* Mengatur posisi logo dan navigasi */
+.navbar-kuliner > .container {
+    display: flex;
+    align-items: center;
+    flex-wrap: nowrap;
+}
+
+/* Mengatur ukuran logo */
+.navbar-kuliner .navbar-logo {
+    display: block;
+    width: 160px;
+    max-width: 100%;
+    height: 55px;
+    object-fit: contain;
+}
+
+/* Mengatur posisi logo */
+.navbar-kuliner .navbar-brand {
+    display: flex;
+    align-items: center;
+    margin-right: auto;
+    padding: 0;
+}
+
+/* Mengatur tombol hamburger publik */
+.navbar-kuliner .navbar-toggler {
+    margin-left: auto;
+    flex-shrink: 0;
+}
+
+/* Mengatur menu navigasi desktop */
+@media (min-width: 992px) {
+    .navbar-kuliner .navbar-collapse {
+        display: flex !important;
+        flex-basis: auto;
+    }
+}
+
+/* Mengatur navbar pada HP */
+@media (max-width: 991.98px) {
+
+    /* Mengizinkan menu turun ke baris berikutnya */
+    .navbar-kuliner > .container {
+        flex-wrap: wrap;
+    }
+
+    /* Mengecilkan logo */
+    .navbar-kuliner .navbar-logo {
+        width: 130px;
+        height: 48px;
+    }
+
+    /* Memastikan tombol hamburger berada di kanan */
+    .navbar-kuliner .navbar-toggler {
+        display: block;
+        margin-left: auto;
+        order: 2;
+    }
+
+    /* Membuat menu menggunakan satu baris penuh */
+    .navbar-kuliner .navbar-collapse {
+        flex-basis: 100%;
+        width: 100%;
+        order: 3;
+        padding-top: 12px;
+    }
+
+    /* Mengatur posisi menu ketika dibuka */
+    .navbar-kuliner .navbar-nav {
+        margin-left: 0 !important;
+        width: 100%;
+    }
+
+    /* Menghilangkan jarak kiri menu */
+    .navbar-kuliner .nav-link {
+        margin-left: 0;
+        padding: 10px 0;
+    }
+}
+
+
+/* =====================================
+   PERBAIKAN NAVIGASI ADMIN
+===================================== */
+
+/* Mengatur baris tombol dan nama admin */
+.admin-header-top {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 12px;
+    margin-bottom: 10px;
+}
+
+/* Menyembunyikan tombol hamburger di desktop */
+.admin-sidebar-toggle {
+    display: none;
+    border: none;
+    background: none;
+    color: #212529;
+    font-size: 27px;
+    line-height: 1;
+    padding: 3px 8px;
+    cursor: pointer;
+}
+
+/* Mengatur nama admin */
+.admin-user-name {
+    color: #212529;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+/* Mengatur navigasi admin pada HP */
+@media (max-width: 768px) {
+
+    /* Mengatur posisi tombol dan nama admin */
+    .admin-header-top {
+        justify-content: flex-start;
+        gap: 10px;
+        margin-bottom: 15px;
+    }
+
+    /* Memunculkan tombol hamburger */
+    .admin-sidebar-toggle {
+        display: block !important;
+        flex-shrink: 0;
+    }
+
+    /* Mengatur nama admin */
+    .admin-user-name {
+        display: block;
+        font-size: 15px;
+    }
+}
+
+/* =====================================
+   PERBAIKAN HEADER ADMIN
+===================================== */
+
+/* Mengatur posisi seluruh bagian header */
+.admin-header-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin: 0;
+}
+
+/* Mengatur tombol dan judul di sebelah kiri */
+.admin-header-left {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+/* Mengatur judul halaman */
+.admin-header-left h5 {
+    margin: 0;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+/* Mengatur tombol hamburger */
+.admin-sidebar-toggle {
+    display: none;
+    border: none;
+    background: none;
+    color: #212529;
+    font-size: 27px;
+    line-height: 1;
+    padding: 3px 8px;
+    cursor: pointer;
+}
+
+/* Mengatur nama admin */
+.admin-user-name {
+    font-size: 14px;
+    font-weight: bold;
+    color: #212529;
+}
+
+/* Tampilan header pada HP */
+@media (max-width: 768px) {
+
+    .admin-header {
+        padding: 15px 20px;
+    }
+
+    .admin-sidebar-toggle {
+        display: block !important;
+    }
+
+    .admin-header-left {
+        gap: 10px;
+    }
+
+    .admin-header-left h5 {
+        font-size: 20px;
+    }
+
+    .admin-user-name {
+        font-size: 14px;
+    }
+}
