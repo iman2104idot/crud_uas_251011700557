@@ -1,0 +1,23 @@
+# Konfigurasi deployment Laravel ke Wasmer.
+
+load("//anybuild/tools:laravel.bzl", "laravel_build", "laravel_config", "laravel_serve")
+
+# Pengaturan aplikasi Laravel.
+config = laravel_config(
+    schema = 1,
+    php_version = "8.3",
+    commands = {
+        "start": "php -S 0.0.0.0:$PORT -t public",
+        "after_deploy": "php artisan migrate --force",
+    },
+)
+
+# Proses build aplikasi.
+build = laravel_build(config)
+
+# Menjalankan aplikasi di Wasmer.
+laravel_serve(
+    config,
+    build,
+    name = "crud_uas_251011700557",
+)
